@@ -23,3 +23,11 @@ As you go up ther VIM* stack the problem only gets worse as the chips increase i
 ## Geniatech 
 
 The XPI-S905X is a promising offering from Genitech with it basically being a small ATV with PI output pins added, adding to the cost a bit. It's literally the same specs as most ATV's but with an ageing chip this is the type of project where moving up the stack is probably a good idea for avaiblity. 
+
+## Banana Pi
+
+These guys have released multiple boards specifically targeting the Raspberry Pi's specs with Amlogic at the core of the boards to beat them, but the price is way out of reach for the goal. Plus the stock from my research is always in low volumes? It's chinese as all heck for a company so its difficult for me to gage numbers.
+
+## Many more.. 
+
+There are so many of these smaller providers, but it hard to find anything that (at time of writing) fits the needs of the MAD community in terms of price. Many of these boards don't come with eMMC Storage on board and require an additional module. More cost again. For now it's an expensive pipe dream.
