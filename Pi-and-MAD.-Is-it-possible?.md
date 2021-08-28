@@ -1,5 +1,3 @@
-# Pi and MAD - Is it possible?
-
 The main reason for this write-up is for this. I recently had my attention bought onto a Raspberry Pi *alternative* which I had not heard of before, it was a little custom board produced by a team of dev's with the goal of meeting the needs of a Raspberry Pi, but with tweaks and differences for another community. This got me thinking.. could a custom board meet the needs of MAD thats already out there?
 
 # First off. Price.
