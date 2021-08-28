@@ -1,5 +1,3 @@
-# CPU - Amlogic, Allwinner, Rockchip.
-
 Many, many ATV's on the market exist with slight variations of each other. A LCD change here, some LED's added there, but they all have a single constant. Every single ATV you find on the market has a CPU made by these 3 fabs. So that narrows it down, it has to be a CPU by these guys, so lets go over them.
 
 ## Amlogic. The only one that matters.
