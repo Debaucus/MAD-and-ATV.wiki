@@ -17,7 +17,7 @@ Here's where we hit a dilema, due to (what I guess is) chip shortages and simply
 In order of release date:
 
 - **S922X** - 12nm process - Q4 2017 Release date.
-- **S905Y2** - 12nm process - Q4 2018 Release date. 
+- ~~**S905Y2** - 12nm process - Q4 2018 Release date. ~~ Wifi only ship.
 - **S905X2** - 12nm process - Q3 2019 Release date.
 
 These look like the best candidates, however.. One thing I notice is the ISA is no longer ARM and switched to 1GbE for all of these ATV's. Until some are tested ability to use these is unknown.
